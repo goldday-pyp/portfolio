@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เว็บแรกของปอนด์</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- หัวข้อใหญ่ h1 -->
+  <header>
+  <h1>สวัสดีครับ ผมชื่อปอนด์</h1>
+  <h2>และนี่คือเว็บไซต์ที่<em>ผมสร้างขึ้นมา</em></h2>
+  </header>
+  
+  <nav>
+    <h2>เมนู</h2>
+    <a href="register.html">สมัครเข้าชมรมบอร์ดเกม</a> |
+    <a href="https://satit.tu.ac.th/en/หน้าหลัก/"
+       target="_blank" rel="noopener">เว็บไซต์โรงเรียนของผม</a>
+       <!-- _blank จะเปิดในแท็บใหม่ noopener ป้องกันให้เว็บที่เปิดไว้ให้มาควบคุมเว็บของเรา -->
+  </nav>
+  <hr>
+  <main>
+  <h2>หน้าหลัก</h2>
+  <p>ผมคือนักเรียนวิชาการออกแบบและพัฒนาเว็บไซต์<br>ผมเข้ามาเพื่อหาความรู้เกี่ยวกับ <em>HTML, CSS และ JavaScript</em> ครับ</p>
+  <img src="images/microsoft-paint-person.png" alt="รูปวาดคนใส่หมวก" width="300">
+  <p>เว็บไซต์นี้ก็จะเกี่ยวกับผมเป็นหลัก และเพจนี้<br>จะมีข้อมูลเกี่ยวกับประสบการณ์ งานอดิเรก และสิ่งที่ผมชอบ</p>
+  <p class="highlight">ส่วนสำหรับผู้ที่อยากสมัครเข้าชมรมบอร์ดเกม<br>แบบฟอร์มจะอยู่ข้างบนครับ</p>
+  </main>
+  <hr>
+
+  <section>
+  <h2 id="me">เกี่ยวกับผม</h2>
+  <p>ผมมีประสบการณ์ในภาษา <strong>Python และ C++</strong> ซึ่งผมได้เรียนมาจากในโรงเรียน<br>และจาก Workshop ที่มหาวิทยาลัยกับโรงเรียนต่างๆ ได้จัดขึ้นมา</p>
+  <p>ตังแต่เด็กๆ เมื่ออยู่ระดับประถมศึกษา <br> แม่ผมก็ได้ส่งผมไปเรียนการเขียนโปรแกรมเพื่อเว็บไซต์ เกม และหุ่นยนต์<br>แต่ผมก็ได้ลืมสิ่งต่างๆ ไปหลายเรื่อง เนื่องจากที่เวลาผ่านมาหลายปีแล้ว</p>
+  </section>
+
+  <section>
+  <h2 id="hobby">งานอดิเรก</h2>
+  <ul> <!-- UL is Unordered List-->
+    <li>วาดรูปบนไอแพด</li>
+    <li>ฟังเพลงแนว EDM, Hyperpop, Experimental</li>
+    <li>เล่นเกมคอมพิวเตอร์ (เช่น Deadlock, Nullscape)</li>
+  </ul>
+  </section>
+
+  <section>
+  <h2 id="skills">ทักษะ</h2>
+
+  <table>
+    <thead>
+      <tr> <!-- This is One Row. Ok-->
+        <th>ทักษะ</th>
+        <th>ระดับ</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>HTML</td>
+        <td>พื้นฐาน</td>
+      </tr>
+      <tr>
+        <td>CSS</td>
+        <td>มือใหม่</td>
+      </tr>
+      <tr>
+        <td>JavaScript</td>
+        <td>วางแผนที่จะเรียน</td>
+      </tr>
+      <tr>
+        <td>Scratch</td>
+        <td>ชำนาญ</td>
+      </tr>
+    </tbody>
+</table>
+  </section>
+
+  <footer>
+    <p>
+      <a href="https://www.w3schools.com/html/html_intro.asp"
+        target="_blank" rel="noopener">ศึกษา HTML ที่ W3Schools</a>
+      <br>
+      <a href="mailto:phunyapat.wanth@dome.tu.ac.th">ติดต่อปอนด์</a>
+      <br>
+      เว็บไซต์นี้ไม่ใช้ AI
+      <br>
+      <a class="btn" href="../../index.html">กลับสู่หน้าหลัก</a>
+    </p>
+  </footer>
+</body>
+</html>
