@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+}
+
+/* ทำให้ size ของ box ตรงที่เรากำหนด */
+/* Sorry teacher most of the comments are in English because I'm too lazy to switch languages. Ok */
+
+body {
+    margin: 0;
+    font-family: "Sarabun", sans-serif;
+    color: rgb(0, 0, 0);
+    background-color: rgb(121, 121, 255);
+    line-height: 1.6;
+}
+
+/* The top of the page or something */
+
+.site-header {
+    display: flex;
+    background-color: rgb(78, 110, 255);
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 1rem 1rem;
+}
+
+
+
+/* rem = font size of root html element */
+
+.logo {
+    color: white;
+    font-size: 1.25rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* ส่วนหลักแล้ว */
+
+.layout {
+    display: grid;
+    gap: 1.5rem;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.news {
+    display: grid;
+    grid-template-columns: 1frr;
+    gap: 1rem;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    background: tomato;
+    border-radius: 8px;
+}
+
+h1 {
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem;
+    background: rgb(255, 139, 119);
+    border-radius: 8px;
+    
+}
+
+/* .btn classes in Stuff with the Card class */
+.card .btn {
+    margin-top: auto;
+    align-items: flex-start;
+    padding: 0.5rem 1rem;
+    background: rgb(144, 144, 249);
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.sidebar {
+    align-self: start;
+    padding: 1rem;
+    background-color: lightskyblue;
+    border-radius: 8px;
+}
+
+/* รูป */
+
+image {
+    max-width: 100%;
+    height: auto;
+}
+
+footer {
+    background-color: rgb(210, 90, 158);
+    color: black;
+    text-align: left;
+    padding: 0.25rem;
+}
+
+/* I gotta do this so people on ALLLLLL the devices can read my Very Cool website!!!!!! */
+
+@media (min-width: 768px) {
+    .news {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .news .big {
+        grid-column: span 2;
+    }
+}
+
+@media (min-width: 1280px) {
+    .news {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .layout {
+        grid-template-columns: 3fr 1fr;
+    }
+}
