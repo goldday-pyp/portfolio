@@ -1,0 +1,25 @@
+body {
+    font-family: "Sarabun", sans-serif;
+    background: rgb(30, 28, 28);
+}
+
+.card {
+    max-width: 360px;
+    margin: 40px auto;
+    padding: 24px;
+    background: whitesmoke;
+    border: 3px solid purple;
+    border-radius: 12px;
+}
+
+.card button {
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.night {
+    background: darkslateblue;
+    color: aliceblue;
+    border-color: aquamarine;
+}
