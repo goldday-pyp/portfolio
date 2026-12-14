@@ -1,0 +1,132 @@
+* { box-sizing: border-box; }
+
+body {
+    background-color: lightseagreen;
+    margin: 0;
+    font-family: 'Sarabun', sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background-color: rgb(90, 210, 160);
+    text-align: center;
+    color: black;
+    margin: 0;
+}
+
+.wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+.layout {
+    display:grid;
+    gap: 16px;
+    padding: 16px;
+}
+
+
+
+input, select, textarea {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    font: inherit;
+    border: 2px solid bisque;
+    border-radius: 8px;
+}
+
+.is-valid { 
+    border-color: greenyellow;
+}
+
+.is-invalid { 
+    border-color: red;
+}
+
+.error-msg {
+    color: red;
+    font-size: 0.85rem;
+    margin: 4px 0 0;
+    min-height: 1em;
+}
+
+.counter {
+    color: grey;
+    font-size: 0.85rem;
+    text-align: right;
+    margin: 4px 0 0;
+}
+
+.success {
+    color: green;
+    font-weight: bold;
+}
+
+.status {
+    color: orange; 
+    font-weight: bold;
+}
+
+.note {
+    color: yellow; 
+    font-size: 0.85rem;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.card {
+    border: 2px solid lightblue;
+    border-radius: 10px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    background: rgb(121, 231, 203);
+}
+
+.card h3 {
+    margin: 0 0 6px; color: rgb(115, 118, 207);
+}
+
+.card p { 
+    margin: 2px 0; 
+}
+
+.highlight {
+    border-color: rgb(76, 0, 255);
+    background: aquamarine
+}
+
+footer {
+    background-color: rgb(90, 210, 160);
+    color:black;
+    text-align: left;
+    padding:16px;
+}
+
+@media (min-width: 390px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 768px) {
+    .cards {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 1280px) {
+
+    .layout {
+        grid-template-columns: 1fr 1fr;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+}
+

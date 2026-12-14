@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="th">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>สมัครคลับออนไลน์</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="top">
+            <h1>สมัครคลับออนไลน์</h1>
+            <p>Club Online Register form</p>
+        </header>
+
+        <main class="layout">
+            <section class="form-box">
+                <h2>Register</h2>
+                <form id="club-form" novalidate> 
+                     <!-- Yo btw these each got an Error message. That shows up when your info ain't what they want.-->
+                    <label for="nickname">ชื่อเล่น / Nickname</label>
+                    <input id="nickname" type="text" placeholder="ex. ปอนด์">
+                    <p id="nickname-error" class="error-msg"></p>
+
+                    <label for="email">อีเมล / E-mail</label>
+                    <input id="email" type="text" placeholder="ex. pypwt.goldday@pondmail.com">
+                    <p id="email-error" class="error-msg"></p>
+
+                     <!-- doki doki literature club-->
+                    <label for="club">ชมรม / Club</label>
+                    <select id="club">
+                        <option value="">--เลือกชมรม--</option>
+                        <option>ชมรม E-Sports</option>
+                        <option>ชมรมพัฒนาเว็บไซต์</option>
+                        <option>ชมรมบอร์ดเกม</option>
+                        <option>ชมรมวรรณกรรม</option>
+                        <option>ชมรมหมาล่า</option>
+                    </select>
+                    <p id="club-error" class="error-msg"></p>
+
+                    <label for="bio">แนะนำตัว / Introduce yourself</label>
+                    <textarea id="bio" rows="3"></textarea>
+                    <span id="bio-count" class="counter">0/100</span>
+                    <p id="bio-error" class="error-msg"></p>
+
+                    <button type="submit">สมัคร / Submit</button>
+
+                </form>
+                <p class="success" id="result"></p>
+            </section>
+            
+            <section class="api-box">
+                <h2>Example Members [API]</h2>
+                <p class="note">from JSONPlaceholder, example Stuff</p>
+                <button id="reload" type="button">
+                    Reload
+                </button>
+                <p class="status" id="status"></p>
+                <div id="user-list" class="cards"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>ET32203 บทที่ 7</p>
+            <p><a class="btn" href="../../index.html">กลับสู่หน้าหลัก</a></p>
+            <p>เว็บไซต์นี้ไม่ใช้ AI</p>
+        </footer>
+
+        <script src="form.js"></script>
+        <script src="api.js"></script>
+        <!-- This is where them magic happens.....-->
+    </body>
+</html>
